@@ -7816,7 +7816,7 @@ Put, Strike: 150, Maturity: 02/06/2026, OptionMetrics(price=8.860930566268905, d
 <div class="jp-InputPrompt jp-InputArea-prompt">In [36]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1">#vary stock price around current spot</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1">#vary stock price around current spot and vol around estimated vol</span>
 <span class="c1">#latest_spot = clean_prices.sort_values("Date", ascending=False)["S (EUR)"][0]</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">option_risks</span><span class="p">(</span><span class="n">option</span><span class="p">):</span>
@@ -7950,7 +7950,7 @@ Name: 2, dtype: object
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>We observe that our model overprices all three options. We could numerically solve for IVs with scipy.optimize</p>
+<p>We observe that our model price exceeds the market quotes for all three options at our estimated volatility. We could numerically solve for IVs with scipy.optimize</p>
 </div>
 </div>
 </div>
